@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Legislative Work | Office of Congresswoman Bernadette S. Barbers</title>
+  <meta name="description" content="Legislative Work archive of Congresswoman Bernadette S. Barbers featuring House Bills, policy categories, summaries, and PDF documents." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span>Republic of the Philippines</span>
+      <span>Public Information & Transparency Portal</span>
+      <span>2nd District, Surigao del Norte</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="index.html#home" class="brand" aria-label="Office of Congresswoman Bernadette S. Barbers">
+        <div class="brand__seal"><img src="assets/images/House Logo/House Logo.png" alt="House of Representatives Seal"></div>
+        <div>
+          <strong>Office of Rep. Bernadette S. Barbers</strong>
+          <span>2nd District, Surigao del Norte</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="legislative-work.html">Legislative Work</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#transparency">Transparency</a>
+        <a href="index.html#media">Media</a>
+        <a href="photo-gallery.html">Gallery</a>
+        <a href="public-assistance.html">Assistance</a><a href="index.html#contact" class="nav-cta">Contact</a>
+        
+        <form class="site-search" role="search">
+          <input type="search" class="site-search-input" placeholder="Search..." aria-label="Search site">
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="legislative-hero-image">
+      <img src="assets/images/legislative/house-plenary-hero.png" alt="House of Representatives plenary hall" class="legislative-hero-bg">
+      <div class="legislative-hero-overlay"></div>
+      <div class="container legislative-hero-content">
+        <div class="section-kicker">Legislative Work</div>
+        <h1>House Bills and policy initiatives.</h1>
+        <p>Browse the legislative measures filed by Congresswoman Bernadette S. Barbers, including policy summaries, categories, status, and official PDF documents.</p>
+        <a class="btn" href="#billGrid">Browse House Bills</a>
+      </div>
+    </section>
+
+
+    
+<section class="section">
+<div class="container">
+<div class="section-kicker">Inside the House of Representatives</div>
+<h2 class="section-title">Legislative Leadership in Action</h2>
+<div class="legislative-carousel">
+<img id="legislativeCarouselImage" src="assets/images/legislative-carousel/house1.jpg" alt="Legislative Work">
+<div class="legislative-carousel-controls">
+<button onclick="prevLegislativeSlide()">←</button>
+<button onclick="nextLegislativeSlide()">→</button>
+</div>
+</div>
+</div>
+</section>
+<script>
+const legislativeSlides=[
+'assets/images/legislative-carousel/house1.jpg',
+'assets/images/legislative-carousel/house2.jpg',
+'assets/images/legislative-carousel/house3.jpg',
+'assets/images/legislative-carousel/house4.jpg',
+'assets/images/legislative-carousel/house5.jpg',
+'assets/images/legislative-carousel/house6.jpg',
+'assets/images/legislative-carousel/house7.jpg'];
+let legislativeIndex=0;
+function showLegislativeSlide(){document.getElementById('legislativeCarouselImage').src=legislativeSlides[legislativeIndex];}
+function nextLegislativeSlide(){legislativeIndex=(legislativeIndex+1)%legislativeSlides.length;showLegislativeSlide();}
+function prevLegislativeSlide(){legislativeIndex=(legislativeIndex-1+legislativeSlides.length)%legislativeSlides.length;showLegislativeSlide();}
+setInterval(nextLegislativeSlide,5000);
+</script>
+
+<section class="legislative-overview-section">
+      <div class="container legislative-overview-grid">
+        <article class="legislative-overview-card">
+          <span class="overview-icon">📄</span>
+          <h3>House Bills Filed</h3>
+          <div class="overview-number">28</div>
+          <p>Total legislative measures documented for public access.</p>
+        </article>
+
+        <article class="legislative-overview-card">
+          <span class="overview-icon">🏛️</span>
+          <h3>Principal Authored Bills</h3>
+          <div class="overview-number">18</div>
+          <p>Measures principally authored by Congresswoman Bernadette S. Barbers.</p>
+        </article>
+
+        <article class="legislative-overview-card">
+          <span class="overview-icon">🤝</span>
+          <h3>Co-Authored Bills</h3>
+          <div class="overview-number">10</div>
+          <p>Measures supported as co-author with fellow members of the House.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted legislative-bills-section">
+      <div class="container">
+        <div class="legislative-summary reveal">
+          <div>
+            <span class="summary-number">18</span>
+            <p>House Bills Filed</p>
+          </div>
+          <div>
+            <span class="summary-number">15+</span>
+            <p>Policy Areas Covered</p>
+          </div>
+          <div>
+            <span class="summary-number">100%</span>
+            <p>Public Access to PDF Documents</p>
+          </div>
+        </div>
+
+        <div class="legislation-toolbar reveal">
+          <div class="author-tabs" id="authorTypeTabs">
+            <button class="author-tab active" type="button" data-author-type="all">All Bills</button>
+            <button class="author-tab" type="button" data-author-type="principal">Principal Author</button>
+            <button class="author-tab" type="button" data-author-type="coauthored">Co-Author</button>
+          </div>
+          <input type="search" id="legislationSearch" placeholder="Search by bill number, title, or category..." aria-label="Search legislation">
+          <div class="legislation-filters" id="legislationFilters"></div>
+        </div>
+
+        <div class="bill-grid" id="billGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Office of Cong. Bernadette S. Barbers</strong>
+        <p>Representative, 2nd District of Surigao del Norte</p>
+      </div>
+      <div><a href="index.html">Back to Home</a></div>
+      <div><a href="public-assistance.html">Public Assistance</a></div>
+    </div>
+  </footer>
+
+  <script src="data/legislation.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config/cms-config.js"></script>
+  <script src="js/cms-public.js"></script>
+  <script src="js/legislative-work.js"></script>
+  <script src="data/media.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="data/reports.js"></script>
+  <script src="js/site-search.js"></script>
+
+<div class="badette-ai-widget" id="badetteAiWidget">
+  <button class="badette-ai-bubble" id="aiBubble" aria-label="Open Badette AI Assistant">
+    <span>💬</span>
+  </button>
+
+  <div class="badette-ai-panel" id="aiPanel" aria-label="Badette AI Assistant">
+    <div class="badette-ai-header">
+      <div>
+        <strong>Badette AI Assistant</strong>
+        <small><span class="ai-status-dot"></span> Online</small>
+      </div>
+      <button id="aiClose" aria-label="Close Badette AI Assistant">✕</button>
+    </div>
+
+    <div class="badette-ai-messages" id="aiMessages">
+      <div class="ai-bot">Maayong adlaw Sir/Ma'am! 👋
+How may I help you today?</div>
+    </div>
+
+    <div class="ai-quick">
+      <button data-aiq="Unsay requirements sa medical assistance?">Medical</button>
+      <button data-aiq="Unsay requirements sa educational assistance?">Education</button>
+      <button data-aiq="Asa ang office?">Office</button>
+      <button data-aiq="Unsay office hours?">Hours</button>
+    </div>
+
+    <div class="ai-input-wrap">
+      <input id="aiInput" type="text" placeholder="Type your question...">
+      <button id="aiSend">Send</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/floating-ai.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+</html>

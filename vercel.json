@@ -1,0 +1,18 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/admin/admin.css",
+      "headers": [{"key": "Content-Type", "value": "text/css; charset=utf-8"}]
+    },
+    {
+      "source": "/admin/admin.js",
+      "headers": [{"key": "Content-Type", "value": "application/javascript; charset=utf-8"}]
+    },
+    {
+      "source": "/config/cms-config.js",
+      "headers": [{"key": "Content-Type", "value": "application/javascript; charset=utf-8"}]
+    }
+  ]
+}

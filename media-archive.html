@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Archive | Office of Congresswoman Bernadette S. Barbers</title>
+  <meta name="description" content="Media archive of news, advisories, public updates, and official articles from the Office of Congresswoman Bernadette S. Barbers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Libre+Baskerville:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip__inner">
+      <span>Republic of the Philippines</span>
+      <span>Public Information & Transparency Portal</span>
+      <span>2nd District, Surigao del Norte</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a href="index.html#home" class="brand" aria-label="Office of Congresswoman Bernadette S. Barbers">
+        <div class="brand__seal"><img src="assets/images/House Logo/House Logo.png" alt="House of Representatives Seal"></div>
+        <div>
+          <strong>Office of Rep. Bernadette S. Barbers</strong>
+          <span>2nd District, Surigao del Norte</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="legislative-work.html">Legislative Work</a>
+        <a href="projects.html">Projects</a>
+        <a href="index.html#transparency">Transparency</a>
+        <a href="media-archive.html">Media</a>
+        <a href="photo-gallery.html">Gallery</a>
+        <a href="public-assistance.html">Assistance</a>
+        <a href="index.html#contact" class="nav-cta">Contact</a>
+        <form class="site-search" role="search">
+          <input type="search" class="site-search-input" placeholder="Search..." aria-label="Search site">
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero media-archive-hero">
+      <div class="container">
+        <div class="section-kicker">Media Archive</div>
+        <h1>News, advisories, and public updates in one searchable archive.</h1>
+        <p>Browse official articles, activity coverage, public updates, and event stories from the Office of Congresswoman Bernadette S. Barbers.</p>
+        <div class="archive-toolbar">
+          <label class="archive-search">
+            <span>Search Media Archive</span>
+            <input type="search" id="mediaArchiveSearch" placeholder="Search by title, event, date, or keyword...">
+          </label>
+          <button class="btn btn-outline" type="button" id="mediaArchiveClear">Clear Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="archive-head">
+          <div>
+            <div class="section-kicker">All Media Updates</div>
+            <h2>Archived stories remain available anytime.</h2>
+            <p id="mediaArchiveCount">Loading media updates...</p>
+          </div>
+          <a class="btn btn-outline" href="index.html#media">Back to Featured Post</a>
+        </div>
+
+        <div class="filters archive-filters" id="mediaArchiveFilters"></div>
+        <div class="media-archive-grid" id="mediaArchiveGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><strong>Office of Cong. Bernadette S. Barbers</strong><p>Public Information & Transparency Portal</p></div>
+      <div class="footer-links"><a href="index.html#top">Back to Home</a><a href="photo-gallery.html">Photo Gallery</a><a href="index.html#contact">Contact</a></div>
+    </div>
+  </footer>
+
+  <script src="data/legislation.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="data/media.js"></script>
+  <script src="data/reports.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config/cms-config.js"></script>
+  <script src="js/cms-public.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/media-archive.js"></script>
+  <script src="js/site-search.js"></script>
+
+  <div class="badette-ai-widget" id="badetteAiWidget">
+    <button class="badette-ai-bubble" id="aiBubble" aria-label="Open Badette AI Assistant">
+      <span>💬</span>
+    </button>
+    <div class="badette-ai-panel" id="aiPanel" aria-label="Badette AI Assistant">
+      <div class="badette-ai-header">
+        <div>
+          <strong>Badette AI Assistant</strong>
+          <small><span class="ai-status-dot"></span> Online</small>
+        </div>
+        <button id="aiClose" aria-label="Close Badette AI Assistant">✕</button>
+      </div>
+      <div class="badette-ai-messages" id="aiMessages">
+        <div class="ai-bot">Maayong adlaw Sir/Ma'am! 👋
+How may I help you today?</div>
+      </div>
+      <div class="ai-quick">
+        <button data-aiq="Unsay requirements sa medical assistance?">Medical</button>
+        <button data-aiq="Unsay requirements sa educational assistance?">Education</button>
+        <button data-aiq="Asa ang office?">Office</button>
+        <button data-aiq="Unsay office hours?">Hours</button>
+      </div>
+      <div class="ai-input-wrap">
+        <input id="aiInput" type="text" placeholder="Type your question...">
+        <button id="aiSend">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/floating-ai.js"></script>
+  <script src="js/motion.js"></script>
+</body>
+</html>
